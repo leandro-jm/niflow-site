@@ -1,0 +1,35 @@
+# Niflow
+
+> A Niflow conecta o ERP, o CRM e as APIs que uma empresa já usa ao ChatGPT, ao Claude e a agentes de IA via MCP (Model Context Protocol), com controle de acesso, auditoria e um engenheiro dedicado junto do time do cliente. Atende empresas no Brasil. O diagnóstico inicial é gratuito.
+
+## Serviços
+
+- **Integração de sistemas com IA via MCP:** as APIs do cliente viram ferramentas MCP curadas, com autenticação centralizada, permissão por ferramenta e registro de cada chamada feita pela IA. O cliente não precisa trocar de sistema.
+- **Interface Niflow white label:** interface de conversa para operar os sistemas conectados (consultar, cadastrar, aprovar, atualizar), com formulários e gráficos sob demanda. Leva o nome, as cores e o domínio do cliente.
+- **Forward Deployed Engineering (FDE):** um engenheiro da Niflow entra na rotina do time do cliente, constrói a integração junto com quem usa e transfere o conhecimento.
+- **Da planilha ao sistema:** para quem ainda opera em planilhas ou WhatsApp, a Niflow constrói um sistema enxuto que já nasce pronto para MCP.
+- **Organização de apps feitos com vibe coding:** revisão de segurança, estrutura, deploy e documentação de apps criados no Lovable, Bolt, Cursor e ferramentas parecidas.
+
+## Como funciona
+
+1. Diagnóstico: mapeamento dos sistemas, das perguntas que o time quer fazer à IA e do que pode ser exposto.
+2. Conexão: os endpoints das APIs viram ferramentas MCP, com nomes e descrições que a IA entende.
+3. Governança: credenciais centralizadas, permissões por ferramenta e logs de auditoria.
+4. Operação contínua: monitoramento e ajuste das ferramentas quando as APIs mudam.
+
+## Para quem
+
+- Pequenas e médias empresas com ERP, CRM ou sistemas de gestão.
+- Software houses e SaaS que querem levar o próprio produto para dentro do ChatGPT e do Claude dos clientes.
+- Times que constroem agentes de IA e precisam de ferramentas reais com segurança e rastreabilidade.
+
+## Contratação
+
+- Diagnóstico: gratuito.
+- Piloto de 30 dias: um sistema conectado ou organizado, com um caso de uso real. A proposta sai do diagnóstico.
+- Operação mensal: camada MCP hospedada, monitoramento, auditoria e manutenção. O valor é definido no diagnóstico.
+
+## Contato
+
+- Site: https://niflow.com.br/
+- WhatsApp: +55 48 99131-0699 (https://wa.me/5548991310699)
