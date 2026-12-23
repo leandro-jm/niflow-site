@@ -14,9 +14,9 @@
 
 Além de integrar sistemas, a Niflow mantém sistemas próprios por segmento. O estágio de cada um está entre parênteses.
 
-- [Corretores de imóveis](https://niflow.com.br/solucoes/corretores/) (no ar, na Grande Florianópolis): site próprio para o corretor, com busca, mapa de bairros, WhatsApp em cada imóvel, CRM nos planos pagos e catálogo compartilhado consultável pelo ChatGPT. O produto se chama Pego a Chave (https://pegoachave.com.br/).
+- [Corretores de imóveis](https://niflow.com.br/solucoes/corretores/) (no ar, na Grande Florianópolis): site próprio para o corretor, com busca, mapa de bairros, WhatsApp em cada imóvel, CRM nos planos pagos e catálogo compartilhado consultável pelo ChatGPT. O produto é o Pego a Chave, da Niflow (https://pegoachave.com.br/).
 - [Locadoras de veículos](https://niflow.com.br/solucoes/locadoras-de-veiculos/) (funcional, com piloto aberto): frota, contrato, vistoria de retirada e devolução e manutenção por veículo.
-- [Locadoras de equipamentos](https://niflow.com.br/solucoes/locadoras-de-equipamentos/) (em construção, com piloto aberto): atendimento e contrato pelo WhatsApp e emissão da nota de locação.
+- [Locadoras de equipamentos](https://niflow.com.br/solucoes/locadoras-de-equipamentos/) (em construção, com piloto aberto): o piloto começa pela emissão das notas de locação em lote, a partir da planilha da locadora; o atendimento, o contrato e a cobrança pelo WhatsApp vêm na etapa seguinte.
 - Lista de espera, ainda em desenvolvimento: [construtoras e empreiteiras](https://niflow.com.br/solucoes/construtoras/), [escritórios de contabilidade](https://niflow.com.br/solucoes/contabilidade/) (parceria) e [oficinas mecânicas](https://niflow.com.br/solucoes/oficinas/).
 
 ## Como funciona
