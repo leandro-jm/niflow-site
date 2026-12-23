@@ -119,6 +119,33 @@
       },
       "price": "0",
       "priceCurrency": "BRL"
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Sistema para corretores de imóveis",
+       "description": "Mais de 650 mil corretores disputam o mesmo cliente. Sua vitrine própria, com o catálogo também no ChatGPT. Estágio: No ar · Grande Florianópolis.",
+       "url": "https://niflow.com.br/solucoes/corretores/"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Sistema para locadoras de veículos",
+       "description": "Frota, contrato, vistoria e manutenção num lugar só. Sua locadora fora da planilha, do contrato à devolução. Estágio: Funcional · piloto aberto.",
+       "url": "https://niflow.com.br/solucoes/locadoras-de-veiculos/"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Sistema para locadoras de equipamentos",
+       "description": "A reforma tributária muda a emissão de notas a partir de 2027. Do WhatsApp à nota, sem digitar. Estágio: Piloto aberto.",
+       "url": "https://niflow.com.br/solucoes/locadoras-de-equipamentos/"
+      }
      }
     ]
    }
@@ -190,126 +217,29 @@
       "@type": "Answer",
       "text": "O piloto foi desenhado para ter um caso de uso rodando em até 30 dias. O prazo exato sai do diagnóstico."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "Vocês têm sistema pronto para o meu segmento?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Para alguns, sim. Corretores de imóveis já têm um sistema no ar, e locadoras de veículos e de equipamentos têm piloto aberto. Construtoras, escritórios de contabilidade e oficinas estão em lista de espera. Se o seu segmento não aparece, o diagnóstico mostra o caminho."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O que significam os selos das soluções?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Eles dizem o estágio de cada solução. “No ar” é sistema em uso hoje. “Funcional · piloto aberto” é sistema que já funciona e está recebendo as primeiras empresas. “Piloto aberto” é sistema em construção, com vagas para quem quer começar junto. “Lista de espera” é solução que ainda não existe: quem entra na lista é avisado quando ela abrir."
+     }
     }
    ]
   }
  ]
 }
 </script>
-<style>
-body{margin:0;background:#FFFFFF}
-a{color:#1E3A8A}a:hover{color:#172554}
-.nf, .nf *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-@property --nf-angle{syntax:'<angle>';inherits:false;initial-value:0deg}
-@keyframes nf-drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(48px,-36px) scale(1.12)}100%{transform:translate(0,0) scale(1)}}
-@keyframes nf-drift2{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-56px,30px) scale(.92)}100%{transform:translate(0,0) scale(1)}}
-@keyframes nf-in{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
-@keyframes nf-flow{to{stroke-dashoffset:-24}}
-@keyframes nf-travel{0%{top:0;opacity:0}20%{opacity:1}80%{opacity:1}100%{top:calc(100% - 8px);opacity:0}}
-@keyframes nf-marquee{to{transform:translateX(-50%)}}
-@keyframes nf-pulse{0%{box-shadow:0 0 0 0 rgba(22,163,74,.5)}70%{box-shadow:0 0 0 8px rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
-@keyframes nf-spin{to{--nf-angle:360deg}}
-@keyframes nf-under{to{background-size:100% 38%}}
-@keyframes nf-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-@keyframes nf-s1{0%,2%{opacity:0;transform:translateY(12px)}6%,90%{opacity:1;transform:none}95%,100%{opacity:0;transform:none}}
-@keyframes nf-s2{0%,12%{opacity:0;transform:translateY(12px)}16%,90%{opacity:1;transform:none}95%,100%{opacity:0;transform:none}}
-@keyframes nf-s3{0%,22%{opacity:0;transform:translateY(16px) scale(.97)}27%,90%{opacity:1;transform:none}95%,100%{opacity:0;transform:none}}
-@keyframes nf-s4{0%,48%{opacity:0;transform:translateY(12px)}53%,90%{opacity:1;transform:none}95%,100%{opacity:0;transform:none}}
-@keyframes nf-s5{0%,62%{opacity:0;transform:translateY(12px)}67%,90%{opacity:1;transform:none}95%,100%{opacity:0;transform:none}}
-@keyframes nf-press{0%,40%{transform:none;filter:none}43%{transform:scale(.96);filter:brightness(.9)}46%,100%{transform:none;filter:none}}
-@keyframes nf-type{0%,28%{width:0}38%,100%{width:100%}}
-.nf-s1{animation:nf-s1 14s ease-in-out infinite}
-.nf-s2{animation:nf-s2 14s ease-in-out infinite}
-.nf-s3{animation:nf-s3 14s ease-in-out infinite}
-.nf-s4{animation:nf-s4 14s ease-in-out infinite}
-.nf-s5{animation:nf-s5 14s ease-in-out infinite}
-.nf-press{animation:nf-press 14s ease-in-out infinite}
-.nf-type{display:inline-block;overflow:hidden;white-space:nowrap;vertical-align:bottom;animation:nf-type 14s steps(24,end) infinite}
-.nf-header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.72);-webkit-backdrop-filter:saturate(1.6) blur(14px);backdrop-filter:saturate(1.6) blur(14px)}
-.nf-blob{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;animation:nf-drift 18s ease-in-out infinite}
-.nf-blob2{animation:nf-drift2 22s ease-in-out infinite}
-.nf-grid-bg{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(148,163,184,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.22) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 35%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse 70% 60% at 50% 35%,#000 20%,transparent 75%)}
-.nf-hero-in{opacity:0;animation:nf-in .9s cubic-bezier(.2,.7,.2,1) forwards}
-.nf-d1{animation-delay:.05s}.nf-d2{animation-delay:.18s}.nf-d3{animation-delay:.32s}.nf-d4{animation-delay:.46s}.nf-d5{animation-delay:.6s}.nf-d6{animation-delay:.75s}
-.nf-under{background-image:linear-gradient(var(--hl),var(--hl));background-repeat:no-repeat;background-position:0 88%;background-size:0% 38%;animation:nf-under 1s 1s cubic-bezier(.2,.7,.2,1) forwards}
-@supports (animation-timeline: view()){
-.nf-reveal{animation:nf-in linear both;animation-timeline:view();animation-range:entry 0% cover 22%}
-}
-.nf-card{transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s,border-color .4s,background-color .4s}
-.nf-card:hover{transform:translateY(-6px);box-shadow:0 24px 48px -16px rgba(15,23,42,.22);border-color:var(--accent)}
-.nf-card:hover .nf-ico{transform:rotate(-6deg) scale(1.08);background:var(--accent)}
-.nf-card:hover .nf-ico svg{stroke:#FFFFFF}
-.nf-ico{transition:transform .4s cubic-bezier(.2,.7,.2,1),background-color .3s}
-.nf-ico svg{transition:stroke .3s}
-.nf-btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:10px;transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s}
-.nf-btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px -10px var(--accent)}
-.nf-btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.4) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s}
-.nf-btn:hover::after{transform:translateX(120%)}
-.nf-arrow{display:inline-block;transition:transform .25s}
-.nf-btn:hover .nf-arrow{transform:translateX(4px)}
-.nf-ghost{transition:background-color .25s,border-color .25s,transform .25s}
-.nf-ghost:hover{transform:translateY(-2px);border-color:#0F172A}
-.nf-link{position:relative;text-decoration:none}
-.nf-link::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .3s}
-.nf-link:hover::after{transform:scaleX(1)}
-.nf-flowline{stroke-dasharray:4 8;animation:nf-flow 1s linear infinite}
-.nf-dot{position:absolute;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent);animation:nf-travel 2.4s ease-in-out infinite}
-.nf-dot2{animation-delay:1.2s}
-.nf-chip{transition:transform .3s,border-color .3s,box-shadow .3s}
-.nf-chip:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 8px 20px -10px rgba(15,23,42,.3)}
-.nf-float{animation:nf-float 6s ease-in-out infinite}
-.nf-live{animation:nf-pulse 2s infinite}
-.nf-marquee-mask{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-.nf-marquee{display:flex;width:max-content;animation:nf-marquee 45s linear infinite}
-.nf-marquee-mask:hover .nf-marquee{animation-play-state:paused}
-.nf-ring{position:relative;border-radius:18px;padding:1.5px;background:conic-gradient(from var(--nf-angle),#334155 0deg,#334155 200deg,#93C5FD 280deg,#FFFFFF 320deg,#334155 360deg);animation:nf-spin 6s linear infinite}
-.nf-ring2{animation-delay:-3s}
-.nf-step-num{transition:transform .4s cubic-bezier(.2,.7,.2,1),background-color .3s,color .3s}
-.nf-card:hover .nf-step-num{transform:scale(1.1);background:var(--accent);color:#FFFFFF}
-.nf-row{transition:transform .3s,color .3s}
-.nf-row:hover{transform:translateX(6px)}
-.nf-input{transition:border-color .2s,box-shadow .2s}
-.nf-input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(29,78,216,.15)}
-
-.nf section{scroll-margin-top:72px}
-.nf-mob{display:none}
-.nf-mob summary{list-style:none;cursor:pointer}
-.nf-mob summary::-webkit-details-marker{display:none}
-.nf-mob details[open] .nf-burger-open{display:none}
-.nf-mob details:not([open]) .nf-burger-close{display:none}
-.nf-mob-panel{position:absolute;left:0;right:0;top:100%;background:#FFFFFF;border-bottom:1px solid #E2E8F0;box-shadow:0 24px 40px -20px rgba(15,23,42,.35);padding:8px 20px 20px;display:flex;flex-direction:column}
-.nf-mob-panel a{display:block;padding:14px 4px;border-bottom:1px solid #F1F5F9;font-size:17px;font-weight:600;color:#0F172A;text-decoration:none}
-@media (max-width: 880px){
-.nf-nav-desk{display:none !important}
-.nf-mob{display:flex;align-items:center;gap:10px}
-}
-@media (max-width: 640px){
-.nf-header > div{padding:12px 16px !important}
-.nf section > div[style*="padding: 104px"]{padding:64px 20px !important;gap:32px !important}
-#topo > div:last-of-type{padding:44px 20px 56px !important;gap:40px !important}
-#diagnostico > div:last-of-type, #interface > div{gap:36px !important}
-.nf-card, .nf-ring > div, #fde .nf-reveal[style*="padding: 32px"], #modelo .nf-card{padding:22px !important}
-.nf form{padding:22px !important}
-.nf-hero-ctas a{flex:1 1 100%;justify-content:center}
-.nf-hide-sm{display:none !important}
-.nf-demo-body{min-height:0 !important;padding:16px 12px !important}
-.nf-demo-body > div{max-width:92% !important}
-.nf-cta-row a{flex:1 1 100%;justify-content:center}
-.nf h2{font-size:30px !important}
-}
-@media (prefers-reduced-motion: reduce){
-.nf *, .nf *::after{animation:none !important;transition:none !important}
-.nf-hero-in{opacity:1}
-.nf-under{background-size:100% 38%}
-html{scroll-behavior:auto}
-}
-
-@keyframes nf-rise{from{transform:translateY(18px)}to{transform:none}}
-.nf-hero-in.nf-d2,.nf-hero-in.nf-d3{opacity:1;animation-name:nf-rise}
-.nf-skip{position:absolute;left:-9999px;top:8px;z-index:100;background:#0F172A;color:#fff;padding:10px 14px;border-radius:8px}
-.nf-skip:focus{left:8px}
-</style>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
 <div class="nf" style="--accent: #1D4ED8; --hl: rgba(147,197,253,.55); font-family: Geist, Inter, system-ui, sans-serif; color: #0F172A; background: #FFFFFF; width: 100%">
@@ -329,6 +259,7 @@ html{scroll-behavior:auto}
 <a class="nf-link" href="#fde" style="color: #334155">Modelo FDE</a>
 <a class="nf-link" href="#para-quem" style="color: #334155">Para quem</a>
 <a class="nf-link" href="#sem-sistema" style="color: #334155">Sem sistema?</a>
+<a class="nf-link" href="#solucoes" style="color: #334155">Soluções</a>
 <a class="nf-link" href="#modelo" style="color: #334155">Modelo</a>
 <a class="nf-btn" href="#diagnostico" style="text-decoration: none; background: #0F172A; color: #FFFFFF; padding: 11px 18px; border-radius: 999px; font-weight: 600">Agendar diagnóstico <span class="nf-arrow" aria-hidden="true">→</span></a>
 </nav>
@@ -345,6 +276,7 @@ html{scroll-behavior:auto}
 <a href="#fde">Modelo FDE</a>
 <a href="#para-quem">Para quem</a>
 <a href="#sem-sistema">Sem sistema?</a>
+<a href="#solucoes">Soluções</a>
 <a href="#modelo">Modelo</a>
 <a href="#faq">Dúvidas</a>
 </nav>
@@ -685,10 +617,80 @@ html{scroll-behavior:auto}
 </div>
 </section>
 
+<section id="solucoes" style="background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 48px">
+<div class="nf-reveal" style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
+<p class="nf-label">07 · Soluções prontas</p>
+<h2 class="nf-h2">Sistemas prontos para o seu segmento. Uns no ar, outros abrindo piloto.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #475569">Além de conectar o que você já usa, a Niflow mantém sistemas próprios por segmento. O selo de cada um diz o estágio.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
+<a class="nf-card nf-reveal nf-sol" href="/solucoes/corretores/" style="flex: 1 1 300px; border: 1px solid #E2E8F0; border-radius: 20px; padding: 30px; display: flex; flex-direction: column; gap: 12px; background: linear-gradient(180deg, #F8FAFF, #FFFFFF)">
+<span class="nf-pill">No ar · Grande Florianópolis</span>
+<h3 style="margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.02em">Corretores de imóveis</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; font-weight: 600">Mais de 650 mil corretores disputam o mesmo cliente.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #475569">Sua vitrine própria, com o catálogo também no ChatGPT.</p>
+<span style="margin-top: auto; padding-top: 8px; font-size: 15px; font-weight: 600; color: #1D4ED8">Ver solução <span class="nf-arrow" aria-hidden="true">→</span></span>
+</a>
+<a class="nf-card nf-reveal nf-sol" href="/solucoes/locadoras-de-veiculos/" style="flex: 1 1 300px; border: 1px solid #E2E8F0; border-radius: 20px; padding: 30px; display: flex; flex-direction: column; gap: 12px; background: linear-gradient(180deg, #F8FAFF, #FFFFFF)">
+<span class="nf-pill">Funcional · piloto aberto</span>
+<h3 style="margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.02em">Locadoras de veículos</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; font-weight: 600">Frota, contrato, vistoria e manutenção num lugar só.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #475569">Sua locadora fora da planilha, do contrato à devolução.</p>
+<span style="margin-top: auto; padding-top: 8px; font-size: 15px; font-weight: 600; color: #1D4ED8">Ver solução <span class="nf-arrow" aria-hidden="true">→</span></span>
+</a>
+<a class="nf-card nf-reveal nf-sol" href="/solucoes/locadoras-de-equipamentos/" style="flex: 1 1 300px; border: 1px solid #E2E8F0; border-radius: 20px; padding: 30px; display: flex; flex-direction: column; gap: 12px; background: linear-gradient(180deg, #F8FAFF, #FFFFFF)">
+<span class="nf-pill">Piloto aberto</span>
+<h3 style="margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.02em">Locadoras de equipamentos</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; font-weight: 600">A reforma tributária muda a emissão de notas a partir de 2027.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #475569">Do WhatsApp à nota, sem digitar.</p>
+<span style="margin-top: auto; padding-top: 8px; font-size: 15px; font-weight: 600; color: #1D4ED8">Ver solução <span class="nf-arrow" aria-hidden="true">→</span></span>
+</a>
+</div>
+<div class="nf-reveal" style="display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.02em">Lista de espera</h3>
+<div style="border: 1px solid #E2E8F0; border-radius: 20px; background: #FFFFFF; overflow: hidden">
+<a class="nf-sol nf-sol-row nf-row" href="/solucoes/construtoras/" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; padding: 20px 24px">
+<span class="nf-pill nf-pill-muted" style="align-self: center">Lista de espera</span>
+<span style="flex: 0 1 280px; font-size: 17px; font-weight: 700; letter-spacing: -0.01em">Construtoras e empreiteiras</span>
+<span style="flex: 1 1 280px; font-size: 15px; line-height: 1.5; color: #475569">Em 2027 o imposto passa a ser fechado obra por obra.</span>
+<span style="font-size: 15px; font-weight: 600; color: #1D4ED8">Entrar na lista <span class="nf-arrow" aria-hidden="true">→</span></span>
+</a>
+<a class="nf-sol nf-sol-row nf-row" href="/solucoes/contabilidade/" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; padding: 20px 24px">
+<span class="nf-pill nf-pill-muted" style="align-self: center">Lista de espera · parceria</span>
+<span style="flex: 0 1 280px; font-size: 17px; font-weight: 700; letter-spacing: -0.01em">Escritórios de contabilidade</span>
+<span style="flex: 1 1 280px; font-size: 15px; line-height: 1.5; color: #475569">Transforme a dúvida da reforma em serviço.</span>
+<span style="font-size: 15px; font-weight: 600; color: #1D4ED8">Entrar na lista <span class="nf-arrow" aria-hidden="true">→</span></span>
+</a>
+<a class="nf-sol nf-sol-row nf-row" href="/solucoes/oficinas/" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; padding: 20px 24px">
+<span class="nf-pill nf-pill-muted" style="align-self: center">Lista de espera</span>
+<span style="flex: 0 1 280px; font-size: 17px; font-weight: 700; letter-spacing: -0.01em">Oficinas mecânicas</span>
+<span style="flex: 1 1 280px; font-size: 15px; line-height: 1.5; color: #475569">Orçamento parado no WhatsApp é carro parado no pátio.</span>
+<span style="font-size: 15px; font-weight: 600; color: #1D4ED8">Entrar na lista <span class="nf-arrow" aria-hidden="true">→</span></span>
+</a>
+</div>
+</div>
+<div class="nf-reveal" style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.02em">Em estudo</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #475569">Ainda não há solução para estes segmentos. Toque no seu para ser avisado pelo WhatsApp.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; padding-top: 4px">
+<a class="nf-chip" href="https://wa.me/5548991310699?text=Ol%C3%A1%2C%20Niflow%21%20Quero%20ser%20avisado%20quando%20houver%20solu%C3%A7%C3%A3o%20para%20revendas%20de%20g%C3%A1s%20e%20%C3%A1gua." target="_blank" rel="noopener" aria-label="Revendas de gás e água: quero ser avisado (abre o WhatsApp)" style="border: 1px solid #E2E8F0; border-radius: 12px; padding: 12px 16px; font-weight: 600; font-size: 15px; background: #FFFFFF; color: #0F172A; text-decoration: none">Revendas de gás e água</a>
+<a class="nf-chip" href="https://wa.me/5548991310699?text=Ol%C3%A1%2C%20Niflow%21%20Quero%20ser%20avisado%20quando%20houver%20solu%C3%A7%C3%A3o%20para%20cuidadores%20e%20home%20care." target="_blank" rel="noopener" aria-label="Cuidadores e home care: quero ser avisado (abre o WhatsApp)" style="border: 1px solid #E2E8F0; border-radius: 12px; padding: 12px 16px; font-weight: 600; font-size: 15px; background: #FFFFFF; color: #0F172A; text-decoration: none">Cuidadores e home care</a>
+<a class="nf-chip" href="https://wa.me/5548991310699?text=Ol%C3%A1%2C%20Niflow%21%20Quero%20ser%20avisado%20quando%20houver%20solu%C3%A7%C3%A3o%20para%20pousadas%20e%20hot%C3%A9is." target="_blank" rel="noopener" aria-label="Pousadas e hotéis: quero ser avisado (abre o WhatsApp)" style="border: 1px solid #E2E8F0; border-radius: 12px; padding: 12px 16px; font-weight: 600; font-size: 15px; background: #FFFFFF; color: #0F172A; text-decoration: none">Pousadas e hotéis</a>
+<a class="nf-chip" href="https://wa.me/5548991310699?text=Ol%C3%A1%2C%20Niflow%21%20Quero%20ser%20avisado%20quando%20houver%20solu%C3%A7%C3%A3o%20para%20prote%C3%A7%C3%A3o%20veicular." target="_blank" rel="noopener" aria-label="Proteção veicular: quero ser avisado (abre o WhatsApp)" style="border: 1px solid #E2E8F0; border-radius: 12px; padding: 12px 16px; font-weight: 600; font-size: 15px; background: #FFFFFF; color: #0F172A; text-decoration: none">Proteção veicular</a>
+</div>
+</div>
+<div class="nf-band nf-reveal nf-cta-row">
+<p style="margin: 0; flex: 1 1 420px; font-size: 21px; font-weight: 700; line-height: 1.4; letter-spacing: -0.02em">Não achou o seu segmento? O diagnóstico mostra o caminho.</p>
+<a class="nf-btn" href="#diagnostico" style="text-decoration: none; background: #1D4ED8; color: #FFFFFF; padding: 16px 24px; border-radius: 12px; font-weight: 600; font-size: 16px">Agendar diagnóstico gratuito <span class="nf-arrow" aria-hidden="true">→</span></a>
+</div>
+</div>
+</section>
+
 <section id="modelo" style="background: #F6F8FB; border-bottom: 1px solid #E2E8F0">
 <div style="max-width: 1200px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 48px">
 <div class="nf-reveal" style="display: flex; flex-direction: column; gap: 16px; max-width: 740px">
-<p style="margin: 0; font-family: 'Geist Mono', monospace; font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: #1E3A8A">07 · Modelo de contratação</p>
+<p style="margin: 0; font-family: 'Geist Mono', monospace; font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: #1E3A8A">08 · Modelo de contratação</p>
 <h2 style="margin: 0; font-weight: 800; font-size: clamp(30px, 3.8vw, 44px); line-height: 1.1; letter-spacing: -0.035em">Comece pequeno, prove valor, depois escale.</h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #475569">Cada operação é diferente. Os valores do piloto e da mensalidade saem do diagnóstico, com escopo claro antes de qualquer compromisso.</p>
 </div>
@@ -716,7 +718,7 @@ html{scroll-behavior:auto}
 <section id="faq" style="background: #FFFFFF">
 <div style="max-width: 880px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 32px">
 <div class="nf-reveal" style="display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-family: 'Geist Mono', monospace; font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: #1E3A8A">08 · Dúvidas frequentes</p>
+<p style="margin: 0; font-family: 'Geist Mono', monospace; font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: #1E3A8A">09 · Dúvidas frequentes</p>
 <h2 style="margin: 0; font-weight: 800; font-size: clamp(30px, 3.8vw, 44px); line-height: 1.1; letter-spacing: -0.035em">O que costumam perguntar.</h2>
 </div>
 <div class="nf-reveal" style="display: flex; flex-direction: column; gap: 10px">
@@ -751,6 +753,14 @@ html{scroll-behavior:auto}
 <details style="border: 1px solid #E2E8F0; border-radius: 14px; padding: 20px 22px">
 <summary style="cursor: pointer; font-size: 18px; font-weight: 600; letter-spacing: -0.01em">Quanto tempo leva?</summary>
 <p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #475569">O piloto foi desenhado para ter um caso de uso rodando em até 30 dias. O prazo exato sai do diagnóstico.</p>
+</details>
+<details style="border: 1px solid #E2E8F0; border-radius: 14px; padding: 20px 22px">
+<summary style="cursor: pointer; font-size: 18px; font-weight: 600; letter-spacing: -0.01em">Vocês têm sistema pronto para o meu segmento?</summary>
+<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #475569">Para alguns, sim. Corretores de imóveis já têm um sistema no ar, e locadoras de veículos e de equipamentos têm piloto aberto. Construtoras, escritórios de contabilidade e oficinas estão em lista de espera. Se o seu segmento não aparece, o diagnóstico mostra o caminho.</p>
+</details>
+<details style="border: 1px solid #E2E8F0; border-radius: 14px; padding: 20px 22px">
+<summary style="cursor: pointer; font-size: 18px; font-weight: 600; letter-spacing: -0.01em">O que significam os selos das soluções?</summary>
+<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #475569">Eles dizem o estágio de cada solução. “No ar” é sistema em uso hoje. “Funcional · piloto aberto” é sistema que já funciona e está recebendo as primeiras empresas. “Piloto aberto” é sistema em construção, com vagas para quem quer começar junto. “Lista de espera” é solução que ainda não existe: quem entra na lista é avisado quando ela abrir.</p>
 </details>
 </div>
 </div>
@@ -795,16 +805,15 @@ Enviar pelo WhatsApp <span class="nf-arrow" aria-hidden="true">→</span></a>
 <footer style="background: #0B1220; border-top: 1px solid #1E293B; color: #CBD5E1">
 <div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px">
 <span>© 2026 Niflow</span>
+<a class="nf-link" href="/solucoes/" style="color: #CBD5E1">Soluções por segmento</a>
 <span style="font-family: 'Geist Mono', monospace">niflow.com.br</span>
 </div>
 </footer>
 
 </div>
 
+<script src="/assets/site.js"></script>
 <script>
-document.querySelectorAll('.nf-mob-panel a').forEach(function (a) {
-  a.addEventListener('click', function () { var d = a.closest('details'); if (d) d.removeAttribute('open'); });
-});
 (function () {
   var btn = document.getElementById('wa-btn');
   var form = document.getElementById('form-diagnostico');
